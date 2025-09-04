@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testing HTML Skills</title>
+    <link rel="stylesheet" href="teststyles.css">
+</head>
+<body>
+    
+    <h1>My First Project</h1>
+
+    <p class="firstPara">I am learning HTML and CSS. I am creating a project using these technologies. I will be creating a project as well. The name of my project is <strong>Event Invitation Page</strong>.
+    <br>
+    Today is my first session and I learning about the Web Development Fundamentals. This is an exiting journey and I am committed to learn a lot and become a web developer.</p>
+
+    <hr>
+
+    <h1 class="firstPara">Lists in HTML</h1>
+
+    <h2>Ordered List</h2>
+
+    <ol type="I">
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Papaya</li>
+    </ol>
+
+    <h2>Unordered Lists</h2>
+
+    <ul type="square" class="firstPara">
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Papaya</li>
+    </ul>
+
+    <h2>Nested Lists</h2>
+
+    <p class="firstPara">Meaning of nested lists is - list inside a list. Example, Different foods I like:</p>
+
+    <ol>
+        <li>Fruits</li>
+        <ul>
+            <li>Apple</li>
+            <li>Kiwi</li>
+        </ul>
+
+        <li>Vegetables</li>
+        <ul>
+            <li>Potato</li>
+            <li>Rajma</li>
+        </ul>
+
+        <li>Italian Delicacies</li>
+        <ul>
+            <li>Pizza</li>
+            <li>Pasta</li>
+        </ul>
+    </ol>
+
+    <h2>Definition List</h2>
+
+    <p>This is a special type of list that is used to display the definitions. Example: </p>
+
+    <dl>
+        <dt>Herbivore</dt>
+        <dd>Animals that eat plants.</dd>
+
+        <dt>Carnivore</dt>
+        <dd>Animals that eat flesh of other animals.</dd>
+
+        <dt>Omnivore</dt>
+        <dd>Animals that eat both plants and flesh.</dd>
+    </dl>
+
+    <hr>
+
+    <h1>Media Tags</h1>
+
+    <h2>Image</h2>
+    <img src="https://placehold.co/400x200/red/white?text=Hello+There!&font=playfair+display" alt="This is a placeholder image.">
+
+    <h2>Audio</h2>
+    <audio src="" controls></audio>
+
+    <h2>Video</h2>
+    <video src="" controls></video>
+
+    <h2>Iframes</h2>
+
+    <p>Iframes refer ro Inline Frames. They are used to embed a website inside your website.</p>
+
+    <h3>Google Maps Example</h3>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9691.215053197104!2d77.0496304462107!3d28.46601271539343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d184f6f851763%3A0x55a59c0a65e8d50c!2s32nd%20Avenue!5e0!3m2!1sen!2sin!4v1751175763767!5m2!1sen!2sin" width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <h3>YouTube Video Example</h3>
+    <iframe width="600" height="300" src="https://www.youtube.com/embed/wVX85-rO_7U?si=kh-a1gI6PGT1dkH-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <hr>
+
+    <h1>Tables in HTML</h1>
+
+    <table border="1" cellspacing="0" cellpadding="10" width="50%" align="center">
+        <caption>Students Details</caption>
+        <thead>
+            <tr>
+                <th rowspan="2">Roll No</th>
+                <th rowspan="2">Name</th>
+                <th rowspan="2">Gender</th>
+                <th colspan="2">Other Details</th>
+            </tr>
+            <tr>
+                <th>Height</th>
+                <th>Weight</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Akash</td>
+                <td>Male</td>
+                <td>5'8</td>
+                <td>65</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Bhanu</td>
+                <td>Male</td>
+                <td>5'10</td>
+                <td>70</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Charu</td>
+                <td>Female</td>
+                <td>5'6</td>
+                <td>62</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <h1>Forms in HTML</h1>
+
+    <form action="#" method="get">
+
+        <label for="name-id">Name: </label>
+        <input type="text" placeholder="Enter your Name" name="name" id="name-id"> <br><br>
+        
+        <label for="emailID">Email ID: </label>
+        <input type="email" placeholder="Enter your Email ID" name="emailID" id="emailID"> <br><br>
+        
+        <label for="password">Password: </label>
+        <input type="password" placeholder="Enter your Password" name="password" id="password"> <br><br>
+
+        <label for="">Gender:</label> <br>
+        <input type="radio" name="gender" value="male" id="male">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" value="female" id="female">
+        <label for="female">Female</label>
+        <br><br>
+
+        <label for="">Hobbies</label> <br>
+        <input type="checkbox" name="hobbies" value="swimming" id="swimming"> 
+        <label for="swimming">Swimming</label> <br>
+        <input type="checkbox" name="hobbies" value="cooking" id="cooking"> 
+        <label for="cooking">Cooking</label> <br>
+        <input type="checkbox" name="hobbies" value="rock-climbing" id="rock-climbing">
+        <label for="rock-climbing">Rock Climbing</label>
+        <br><br>
+
+        <label for="country">Country:</label>
+        <select name="country" id="country">
+            <option value="India">India</option>
+            <option value="Canada">Canada</option>
+            <option value="UK">UK</option>
+        </select>
+        <br><br>
+
+        <label for="feedback">Feedback: </label>
+        <textarea placeholder="Give us your Feedback :)" name="feedback" id="feedback"></textarea>
+        <br><br>
+
+        <br>
+        <input type="submit">
+        <input type="reset">
+
+    </form>
+
+    <hr>
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+</body>
+</html>
